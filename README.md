@@ -92,10 +92,6 @@ cmp results/summary.csv docs/report/summary.csv && echo "summary.csv identical"
 - `docs/`: requirements, design records and the committed results (not in the submission zip, except ADR-0003, which a test reads)
 - `.claude/`, `CLAUDE.md`, `.githooks/`, `tickets/`: the AI-agent setup and work records used during development; the fuzzer and the campaign don't need them (two test files check the hooks in `.githooks/` and `.claude/hooks/`)
 
-## How it was built
-
-AI coding agents (Claude Code) wrote nearly all of the code, working in roles I defined; a small part came in with the first commit. From 14 November, an AI assistant (Claude) made day-to-day lead decisions. I approved every commit and push.
-
 ## References
 
 - M. Böhme, V.-T. Pham, A. Roychoudhury. *Coverage-based Greybox Fuzzing as Markov Chain.* ACM CCS 2016. doi:10.1145/2976749.2978428
